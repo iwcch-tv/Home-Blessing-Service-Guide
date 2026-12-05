@@ -39,11 +39,6 @@
   --shadow:0 16px 36px -14px rgba(120,80,40,0.28);
   --radius-lg:26px; --radius-md:18px;
 }
-.archive-bar{ text-align:center; padding:0 16px 2px; }
-.archive-link{ display:inline-flex; align-items:center; gap:5px; padding:7px 16px;
-  border-radius:999px; border:1px solid var(--border); background:var(--card-bg);
-  color:var(--sage-deep); font-size:.84rem; text-decoration:none; transition:.15s ease; }
-.archive-link:hover{ background:var(--peach-1); }
 @media (prefers-color-scheme: dark){
   :root{
     --peach-1:#3a2c20; --peach-2:#2a2017;
@@ -278,6 +273,7 @@ main{padding:22px 16px 6px;}
   text-decoration:none; font-weight:700; font-size:.92rem;
 }
 .quick-btn.is-primary{ background:var(--brand); border-color:var(--brand); color:#fff; }
+.quick-pair{ grid-template-columns:repeat(3,1fr); }   /* 홈페이지 - 전화 - 지도 한 줄 */
 .install-note{ margin:12px 0 0; font-size:.82rem; color:var(--sub-ink); }
 
 /* ---------- Action bar ---------- */
@@ -292,6 +288,15 @@ main{padding:22px 16px 6px;}
 }
 .action-bar button.primary{ background:var(--brand); border-color:var(--brand); color:#fff; }
 .action-bar button:active{ transform:scale(.97); }
+.action-bar{ flex-wrap:wrap; }
+.action-bar > *{ min-width:140px; }   /* 좁은 화면에서 3+1 이 아니라 2+2 로 접히게 */
+.action-bar .action-link{
+  flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+  font-size:.88rem; font-weight:700; padding:13px 8px; border-radius:14px;
+  border:1.5px solid var(--border); background:var(--card-bg); color:var(--ink-head);
+  text-decoration:none; transition:.15s ease;
+}
+.action-bar .action-link:active{ transform:scale(.97); }
 
 .foot-note{
   text-align:center; color:var(--sub-ink); padding:18px 16px 88px;
@@ -370,7 +375,6 @@ main{padding:22px 16px 6px;}
     </div>
     <button type="button" class="week-arrow" id="weekNext" aria-label="다음 주">&rsaquo;</button>
   </div>
-  <div class="archive-bar"><a class="archive-link" href="./archive.html">지난 묵상 다시 보기 <span class="go-arrow">›</span></a></div>
 
   <nav class="day-selector" data-week="w9" role="tablist" aria-label="2026년 11월 11.16 ~ 11.21 요일 선택" hidden>
 <button class="pill pill-news" data-target="day-church-news" role="tab" aria-selected="false"><span class="pill-day">교회안내</span></button>
@@ -2007,8 +2011,9 @@ main{padding:22px 16px 6px;}
               <div class="info-row"><span class="info-k">팩스</span><span class="info-v">02-3411-5479</span></div>
             </div>
             <div class="quick-pair">
+              <a class="quick-btn" href="https://iwcch-homepage.vercel.app/" target="_blank" rel="noopener noreferrer">홈페이지</a>
               <a class="quick-btn is-primary" href="tel:0234121004">전화 걸기</a>
-              <a class="quick-btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%96%91%EC%9E%AC%EB%8C%80%EB%A1%9C53%EA%B8%B8%2018" target="_blank" rel="noopener noreferrer">지도 열기</a>
+              <a class="quick-btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%96%91%EC%9E%AC%EB%8C%80%EB%A1%9C53%EA%B8%B8%2018" target="_blank" rel="noopener noreferrer">지도</a>
             </div>
 
             <p class="info-group-title">예배 시간</p>
@@ -2061,10 +2066,10 @@ main{padding:22px 16px 6px;}
           <div class="block closing-block">
             <h3 class="block-label">바로가기</h3>
             <div class="quick-links">
+              <a class="quick-link" href="./archive.html"><span>지난 묵상 다시 보기<small>이전 주차 보관함</small></span></a>
               <a class="quick-link is-primary" href="https://iwcch-tv.github.io/Sunday-Message-Cell-Group-Sharing/#top" target="_blank" rel="noopener noreferrer"><span>주일말씀 다시보기<small>소그룹 나눔 페이지</small></span></a>
-              <a class="quick-link" href="https://iwcch-homepage.vercel.app/" target="_blank" rel="noopener noreferrer"><span>일원중앙교회 홈페이지<small>교회 안내와 오시는 길</small></span></a>
-              <a class="quick-link" href="https://www.youtube.com/@iwcch-tv" target="_blank" rel="noopener noreferrer"><span>일원중앙교회 유튜브<small>예배 영상과 말씀</small></span></a>
               <a class="quick-link" href="https://www.youtube.com/playlist?list=PLrSK6-9n7KdaSAMHQTev2VmildHhmw3R4" target="_blank" rel="noopener noreferrer"><span>하루시작 3분묵상<small>유튜브 재생목록</small></span></a>
+              <a class="quick-link" href="https://www.youtube.com/@iwcch-tv" target="_blank" rel="noopener noreferrer"><span><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#e2402c"/><path d="M10 8.3v7.4l6.4-3.7z" fill="#fff"/></svg> 일원중앙교회 유튜브<small>예배 영상과 말씀</small></span></a>
             </div>
           </div>
         </article>
@@ -2072,6 +2077,7 @@ main{padding:22px 16px 6px;}
   </main>
 
   <div class="action-bar">
+    <a class="action-link" href="https://iwcch-homepage.vercel.app/" target="_blank" rel="noopener noreferrer">홈페이지</a>
     <button id="btnShare" class="primary" type="button">공유하기</button>
     <button id="btnCopy" type="button">링크 복사</button>
     <button id="btnPrint" type="button">인쇄 · PDF</button>
