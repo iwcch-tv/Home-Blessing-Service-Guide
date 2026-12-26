@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>무릎으로 짓는 축복의 우리 가정 | 대한예수교장로회 일원중앙교회</title>
-<meta name="description" content="'3분묵상'으로 자녀와 함께 하는 축복기도문 — 월요일부터 토요일까지, 하루 한 말씀으로 드리는 우리 가정의 축복기도">
+<meta name="description" content="'아침묵상'으로 자녀와 함께 하는 축복기도문 — 월요일부터 토요일까지, 하루 한 말씀으로 드리는 우리 가정의 축복기도">
 <meta property="og:type" content="website">
 <meta property="og:title" content="무릎으로 짓는 축복의 우리 가정">
-<meta property="og:description" content="'3분묵상'으로 자녀와 함께 하는 축복기도문 — 대한예수교장로회 일원중앙교회">
+<meta property="og:description" content="'아침묵상'으로 자녀와 함께 하는 축복기도문 — 대한예수교장로회 일원중앙교회">
 <meta property="og:image" content="https://iwcch-tv.github.io/Home-Blessing-Service-Guide/thumbnail.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://iwcch-tv.github.io/Home-Blessing-Service-Guide/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="무릎으로 짓는 축복의 우리 가정">
-<meta name="twitter:description" content="'3분묵상'으로 자녀와 함께 하는 축복기도문 — 대한예수교장로회 일원중앙교회">
+<meta name="twitter:description" content="'아침묵상'으로 자녀와 함께 하는 축복기도문 — 대한예수교장로회 일원중앙교회">
 <meta name="twitter:image" content="https://iwcch-tv.github.io/Home-Blessing-Service-Guide/thumbnail.jpg">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#dd6c30">
@@ -27,281 +27,290 @@
 <meta name="apple-mobile-web-app-title" content="축복기도문">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --peach-1:#fdf1e2; --peach-2:#f8e0c8;
-  --brand:#d9663d; --hero-title:#5b3620; --ink-head:#5b3620;
-  --hero-badge-bg:rgba(255,255,255,.72); --hero-badge-border:rgba(91,54,32,.25);
-  --sage:#d9a96a; --sage-bg:#f8ead0; --sage-deep:#9c6a28;
-  --cream:#fffaf3; --ink:#3a2c22; --sub-ink:#8a7768;
-  --card-bg:#ffffff; --border:#f0e2cd;
-  --shadow:0 16px 36px -14px rgba(120,80,40,0.28);
-  --radius-lg:26px; --radius-md:18px;
+  /* 층을 나눠 음영으로 구분한다: 바닥 → 카드 → 안쪽 블록 */
+  --paper:#f2f1ec;            /* 바닥: 카드보다 한 단 어둡게 */
+  --card:#ffffff;             /* 떠 있는 면 */
+  --tint:#fafaf7;             /* 카드 안쪽 들어간 면 */
+  --ink:#1e211c; --ink-head:#101310; --sub-ink:#6e7369;
+  --brand:#27584a; --brand-soft:#f4f8f6; --on-brand:#ffffff;
+  --accent:#8a6a3a; --sand:#faf8f3; --sand-line:#eee8dc;
+  --line:#e6e5de; --line-strong:#d3d2c9;
+  --radius-lg:18px; --radius-md:12px;
+  /* 겹쳐 쌓은 아주 옅은 그림자 */
+  --lift-1:1px 1px 2px rgba(20,24,19,.05), 2px 3px 6px -2px rgba(20,24,19,.06);
+  --lift-2:1px 1px 2px rgba(20,24,19,.05), 4px 7px 16px -6px rgba(20,24,19,.11), 10px 20px 36px -20px rgba(20,24,19,.16);
+  --lift-3:2px 3px 6px -2px rgba(20,24,19,.12), 7px 13px 28px -10px rgba(20,24,19,.19);
+  --shadow:var(--lift-2);
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --peach-1:#3a2c20; --peach-2:#2a2017;
-    --brand:#c1552e; --hero-title:#f3e2c9; --ink-head:#f3e2c9;
-    --hero-badge-bg:rgba(255,255,255,.1); --hero-badge-border:rgba(255,255,255,.28);
-    --sage:#d9a96a; --sage-bg:#332619; --sage-deep:#e2bd7c;
-    --cream:#191510; --ink:#f3e7da; --sub-ink:#c9b6a4;
-    --card-bg:#241d16; --border:#4a3626;
-    --shadow:0 16px 36px -14px rgba(0,0,0,0.55);
+    /* 어두운 화면에서는 그림자 대신 밝기로 층을 만든다 */
+    --paper:#0f110e; --card:#1a1d18; --tint:#21241e;
+    --ink:#e7e9e2; --ink-head:#f5f7f1; --sub-ink:#939a8d;
+    --brand:#79b3a0; --brand-soft:#191d1b; --on-brand:#0f1310;
+    --accent:#cdae79; --sand:#1e1c17; --sand-line:#332e23;
+    --line:#2b2e28; --line-strong:#3b3f37;
+    --lift-1:none;
+    --lift-2:0 1px 0 rgba(255,255,255,.04) inset, 6px 11px 24px -14px rgba(0,0,0,.85);
+    --lift-3:0 1px 0 rgba(255,255,255,.06) inset, 8px 15px 30px -12px rgba(0,0,0,.92);
   }
 }
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{
-  margin:0; background:var(--cream); color:var(--ink);
-  font-family:"Noto Sans KR",sans-serif; line-height:1.75;
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  line-height:1.78; letter-spacing:-.01em;
   -webkit-font-smoothing:antialiased;
 }
-h1,h2,h3{font-family:"Noto Serif KR",serif; margin:0; color:var(--ink-head);}
-p{margin:0 0 .9em; color:var(--ink);}
+h1,h2,h3{font-family:"Noto Serif KR",serif; margin:0; color:var(--ink-head); letter-spacing:-.02em;}
+p{margin:0 0 .95em; color:var(--ink);}
 p:last-child{margin-bottom:0;}
-.wrap{max-width:640px; margin:0 auto; position:relative;}
+.wrap{max-width:620px; margin:0 auto; position:relative;}
 
 /* ---------- Hero ---------- */
 .hero{
   position:relative; overflow:hidden;
-  background:linear-gradient(155deg, var(--peach-1), var(--peach-2) 75%);
-  padding:52px 26px 40px;
-  border-bottom-left-radius:36px; border-bottom-right-radius:36px;
+  background:var(--tint);
+  padding:44px 22px 34px;
+  border-bottom:1px solid var(--line);
 }
-.hero-deco{position:absolute; inset:0; width:100%; height:100%; opacity:.9;}
+.hero-deco{display:none;}
 .hero-inner{position:relative; z-index:2;}
 .hero-kicker{
-  display:inline-block; font-size:.86rem; font-weight:700; color:var(--ink-head);
-  background:var(--hero-badge-bg); padding:6px 14px; border-radius:999px; margin-bottom:18px;
-  letter-spacing:.01em;
+  display:inline-block; font-size:.75rem; font-weight:600; color:var(--sub-ink);
+  background:none; padding:0; margin-bottom:14px; letter-spacing:0;
 }
 .hero h1{
-  font-size:2.15rem; font-weight:900; color:var(--ink-head); line-height:1.32; margin-bottom:18px;
+  font-size:1.95rem; font-weight:700; color:var(--ink-head); line-height:1.38; margin-bottom:16px;
 }
 .hero-intro{
-  font-size:.98rem; color:var(--ink-head); opacity:.85; max-width:30em; margin-bottom:22px;
+  font-size:.94rem; color:var(--ink); opacity:.78; max-width:30em; margin-bottom:20px;
 }
 .hero-meta{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
 .hero-photo{
-  margin:2px 0 22px; border-radius:22px; overflow:hidden;
-  box-shadow:0 14px 30px -16px rgba(90,55,25,.4); border:1px solid var(--border);
+  margin:2px 0 20px; border-radius:var(--radius-lg); overflow:hidden;
+  border:1px solid var(--line); box-shadow:none;
 }
 .hero-photo img{display:block; width:100%; height:auto;}
 .hero-church{
-  font-family:"Noto Serif KR",serif; font-weight:700; font-size:1rem; color:var(--ink-head);
+  font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  font-weight:600; font-size:.9rem; color:var(--ink-head);
 }
 .hero-tag{
   display:inline-flex; align-items:center; gap:7px;
-  font-size:.82rem; font-weight:700; color:var(--ink-head);
-  background:var(--card-bg); border:1px solid var(--border);
-  padding:5px 13px 5px 7px; border-radius:999px; text-decoration:none; transition:.15s ease;
-  box-shadow:0 5px 14px -6px rgba(120,70,30,.45);
+  font-size:.8rem; font-weight:600; color:var(--ink-head);
+  background:var(--card); border:1px solid var(--line-strong);
+  padding:5px 12px 5px 7px; border-radius:999px; text-decoration:none; transition:.15s ease;
+  box-shadow:none;
 }
-.hero-tag:hover, .hero-tag:active{ box-shadow:0 7px 18px -6px rgba(120,70,30,.55); transform:translateY(-1px); }
-.hero-tag .go-arrow{ opacity:.5; font-weight:700; margin-left:1px; }
+.hero-tag:hover{ border-color:var(--brand); color:var(--brand); }
+.hero-tag .go-arrow{ opacity:.45; margin-left:1px; }
 
 /* ---------- Week bar ---------- */
 .week-bar{
-  display:flex; align-items:center; justify-content:center; gap:16px;
-  padding:18px 16px 4px; max-width:640px; margin:0 auto;
+  display:flex; align-items:center; justify-content:center; gap:14px;
+  padding:22px 16px 6px; max-width:620px; margin:0 auto;
 }
 .week-arrow{
-  width:32px; height:32px; border-radius:50%; border:1px solid var(--border); flex:0 0 auto;
-  background:var(--card-bg); color:var(--ink-head); font-size:1.15rem; line-height:1; cursor:pointer;
+  width:30px; height:30px; border-radius:50%; border:1px solid var(--line-strong); flex:0 0 auto;
+  background:transparent; color:var(--ink-head); font-size:1rem; line-height:1; cursor:pointer;
   display:flex; align-items:center; justify-content:center; transition:.15s ease;
 }
-.week-arrow:disabled{ opacity:.3; cursor:default; }
+.week-arrow:hover{ background:var(--tint); }
+.week-arrow:disabled{ opacity:.25; cursor:default; }
 .week-label{ text-align:center; min-width:140px; }
-.week-month{ display:block; font-size:.74rem; color:var(--sub-ink); font-weight:600; letter-spacing:.03em; }
-.week-range{ display:block; font-family:"Noto Serif KR",serif; font-size:1.05rem; font-weight:700; color:var(--ink-head); }
+.week-month{ display:block; font-size:.7rem; color:var(--sub-ink); font-weight:500; letter-spacing:0; }
+.week-range{
+  display:block; font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  font-size:1rem; font-weight:700; color:var(--ink-head); font-variant-numeric:tabular-nums;
+}
 
 /* ---------- Day selector ---------- */
 .day-selector{
   position:sticky; top:0; z-index:20;
-  display:flex; gap:8px; overflow-x:auto; -webkit-overflow-scrolling:touch;
-  padding:14px 16px; background:var(--cream); border-bottom:1px solid var(--border);
-  scrollbar-width:none;
+  display:flex; gap:4px; overflow-x:auto; -webkit-overflow-scrolling:touch;
+  padding:12px 16px; background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line); scrollbar-width:none;
 }
 .day-selector[hidden]{display:none;}
 .day-selector::-webkit-scrollbar{display:none;}
 .pill{
-  flex:1 0 auto; display:flex; flex-direction:column; align-items:center; gap:2px;
-  font-family:"Noto Sans KR",sans-serif; font-weight:700;
-  padding:8px 10px; border-radius:14px; border:1px solid var(--border);
-  background:var(--card-bg); color:var(--sub-ink); cursor:pointer; transition:.18s ease;
-  box-shadow:0 4px 10px -5px rgba(120,70,30,.4);
+  flex:1 0 auto; display:flex; flex-direction:column; align-items:center; gap:1px;
+  font-family:inherit; font-weight:600;
+  padding:7px 11px; border-radius:9px; border:1px solid transparent;
+  background:transparent; color:var(--sub-ink); cursor:pointer; transition:.15s ease;
+  box-shadow:none;
 }
-.pill-day{ font-size:.9rem; }
-.pill-date{ font-size:.66rem; font-weight:600; opacity:.7; }
+.pill:hover{ background:var(--tint); }
+.pill-day{ font-size:.86rem; }
+.pill-date{ font-size:.64rem; font-weight:500; opacity:.75; font-variant-numeric:tabular-nums; }
 .pill-news{ justify-content:center; }
-.pill-news .pill-day{ font-size:.82rem; letter-spacing:-.02em; }
+.pill-news .pill-day{ font-size:.8rem; letter-spacing:-.02em; }
 .pill.is-active{
-  background:var(--brand); border-color:var(--brand); color:#fff;
-  box-shadow:0 6px 16px -5px rgba(160,80,30,.55);
+  background:var(--ink-head); border-color:var(--ink-head); color:var(--paper);
+  box-shadow:none;
 }
 
 /* ---------- Day panels ---------- */
-main{padding:22px 16px 6px;}
+main{padding:26px 16px 6px;}
 .day-panel{display:none;}
-.day-panel.is-active{display:block; animation:fadeIn .25s ease;}
-@keyframes fadeIn{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+.day-panel.is-active{display:block; animation:fadeIn .22s ease;}
+@keyframes fadeIn{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);}}
 
 .day-card{
-  background:var(--card-bg); border:1px solid var(--border); border-radius:var(--radius-lg);
-  box-shadow:var(--shadow); padding:28px 22px 32px;
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius-lg);
+  box-shadow:none; padding:30px 22px 34px;
 }
 .day-title{
-  font-size:1.28rem; font-weight:700; line-height:1.5; color:var(--ink-head); margin-bottom:26px;
+  font-size:1.42rem; font-weight:700; line-height:1.45; color:var(--ink-head); margin-bottom:28px;
 }
 .day-badge{
-  display:block; font-family:"Noto Sans KR",sans-serif; font-size:.78rem; font-weight:700;
-  color:var(--brand); letter-spacing:.08em; margin-bottom:8px;
+  display:block; font-family:inherit; font-size:.73rem; font-weight:600;
+  color:var(--brand); letter-spacing:.02em; margin-bottom:10px;
 }
 .day-ref{
-  display:block; font-family:"Noto Sans KR",sans-serif; font-size:.82rem; font-weight:500;
+  display:block; font-family:inherit; font-size:.8rem; font-weight:500;
   color:var(--sub-ink); margin-top:6px;
 }
-.block{margin-bottom:30px;}
+.block{margin-bottom:34px;}
 .block-label{
-  font-size:.78rem; font-weight:700; color:var(--brand); margin-bottom:12px;
-  letter-spacing:.07em;
+  font-size:.72rem; font-weight:700; color:var(--sub-ink); margin-bottom:12px;
+  letter-spacing:.06em;
 }
 .verse-block{
-  border-left:3px solid var(--brand); padding:2px 0 2px 16px;
+  border-left:2px solid var(--brand); padding:2px 0 2px 18px;
 }
-.verse-block .block-label{margin-bottom:12px;}
+.verse-block .block-label{margin-bottom:12px; color:var(--brand);}
 .verse-head{
   display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
   margin-bottom:14px;
 }
 .verse-head .block-label{margin-bottom:0;}
-.verse-toggle{
-  display:inline-flex; gap:6px; flex:0 0 auto;
-}
+.verse-toggle{ display:inline-flex; gap:4px; flex:0 0 auto; }
 .vtab{
-  font-family:"Noto Sans KR",sans-serif; font-size:.72rem; font-weight:700;
-  border:1px solid var(--border); background:var(--card-bg); color:var(--sub-ink);
-  padding:4px 11px; border-radius:999px; cursor:pointer; transition:.15s ease;
+  font-family:inherit; font-size:.71rem; font-weight:600;
+  border:1px solid var(--line-strong); background:transparent; color:var(--sub-ink);
+  padding:4px 10px; border-radius:7px; cursor:pointer; transition:.15s ease;
 }
-.vtab.is-active{ background:var(--brand); border-color:var(--brand); color:#fff; }
+.vtab.is-active{ background:var(--ink-head); border-color:var(--ink-head); color:var(--paper); }
 .verse-text{
-  font-family:"Noto Serif KR",serif; font-style:italic; font-size:1.02rem; font-weight:500; line-height:1.85;
-  color:var(--ink-head); margin-bottom:10px;
+  font-family:"Noto Serif KR",serif; font-style:normal; font-size:1.06rem; font-weight:500;
+  line-height:1.95; color:var(--ink-head); margin-bottom:10px; letter-spacing:-.015em;
 }
 .verse-text[hidden]{display:none;}
-.verse-ref{font-size:.83rem; color:var(--sub-ink); font-weight:500; margin:0; font-style:normal;}
-.illus{margin:20px 0;}
+.verse-ref{font-size:.8rem; color:var(--sub-ink); font-weight:500; margin:0; font-style:normal;}
+.illus{margin:24px 0;}
 .illus img{
   width:100%; height:auto; display:block; border-radius:var(--radius-md);
-  box-shadow:0 10px 24px -12px rgba(120,60,20,.32);
+  border:1px solid var(--line); box-shadow:none;
 }
 .prayer-block{
-  background:var(--sage-bg); border-radius:var(--radius-md); padding:20px 20px 18px;
+  background:var(--tint); border:1px solid var(--line); border-radius:var(--radius-md);
+  padding:22px 20px 20px;
 }
 .instruction{
-  font-size:.85rem; color:var(--sage-deep); font-style:italic; margin-bottom:12px;
+  font-size:.83rem; color:var(--sub-ink); font-style:normal; margin-bottom:14px;
+  padding-left:11px; border-left:2px solid var(--line-strong);
 }
-.closing-block{border-top:1px solid var(--border); padding-top:24px;}
+.closing-block{border-top:1px solid var(--line); padding-top:28px;}
 .sunday-link{
-  display:block; text-align:center; margin-top:28px; padding:14px 16px; border-radius:14px;
-  background:var(--brand); color:#fff; font-weight:700; font-size:.95rem; text-decoration:none;
+  display:block; text-align:center; margin-top:30px; padding:15px 16px; border-radius:var(--radius-md);
+  background:var(--ink-head); color:var(--paper); font-weight:600; font-size:.93rem; text-decoration:none;
 }
-.sunday-link:active{ transform:scale(.98); }
+.sunday-link:active{ opacity:.85; }
 .creed-text{
-  font-family:"Noto Serif KR",serif; font-style:italic; line-height:1.9; color:var(--ink-head);
-  font-size:.97rem;
+  font-family:"Noto Serif KR",serif; font-style:normal; line-height:1.95; color:var(--ink-head);
+  font-size:1rem;
 }
 .order-list{ margin:0; padding:0; list-style:none; }
-.order-list li{ padding:8px 0; border-bottom:1px solid var(--border); font-size:.92rem; color:var(--ink-head); }
+.order-list li{ padding:9px 0; border-bottom:1px solid var(--line); font-size:.91rem; color:var(--ink-head); }
 .order-list li:last-child{ border-bottom:none; }
 .num-list{ margin:0; padding:0; list-style:none; counter-reset:numli; }
 .num-list li{
-  counter-increment:numli; position:relative; padding:3px 0 3px 32px; margin-bottom:12px; line-height:1.75;
+  counter-increment:numli; position:relative; padding:3px 0 3px 30px; margin-bottom:13px; line-height:1.8;
 }
 .num-list li:last-child{ margin-bottom:0; }
 .num-list li::before{
-  content:counter(numli); position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%;
-  background:var(--brand); color:#fff; font-size:.72rem; font-weight:700;
-  display:flex; align-items:center; justify-content:center;
+  content:counter(numli) "."; position:absolute; left:0; top:0;
+  color:var(--brand); font-size:.84rem; font-weight:700;
+  font-variant-numeric:tabular-nums;
 }
 .amen{
-  text-align:right; font-family:"Noto Serif KR",serif; font-weight:700; font-size:1rem;
-  color:var(--brand); letter-spacing:.08em; margin-top:8px;
+  text-align:right; font-family:"Noto Serif KR",serif; font-weight:700; font-size:.98rem;
+  color:var(--brand); letter-spacing:.06em; margin-top:10px;
 }
 .info-list{ margin:14px 0 6px; }
 .info-row{
-  display:flex; gap:12px; padding:8px 0; border-bottom:1px solid var(--border); font-size:.92rem;
+  display:flex; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:.91rem;
 }
 .info-row:last-child{ border-bottom:none; }
-.info-k{ flex:0 0 82px; color:var(--sub-ink); font-weight:700; }
+.info-k{ flex:0 0 82px; color:var(--sub-ink); font-weight:600; }
 .info-v{ flex:1; color:var(--ink-head); }
 .info-group-title{
-  font-size:.82rem; font-weight:700; color:var(--brand); letter-spacing:.05em;
-  margin:22px 0 2px;
+  font-size:.78rem; font-weight:700; color:var(--sub-ink); letter-spacing:.05em;
+  margin:24px 0 2px;
 }
 .info-group-first{ margin-top:4px; }
 .motto{
-  margin:0 0 28px; padding:18px 18px 16px; border-radius:var(--radius-md);
-  background:var(--sage-bg); text-align:center;
+  margin:0 0 30px; padding:20px 18px 18px; border-radius:var(--radius-md);
+  background:var(--tint); border:1px solid var(--line); text-align:center;
 }
 .motto-year{
-  display:block; font-size:.74rem; font-weight:700; color:var(--brand); letter-spacing:.08em; margin-bottom:8px;
+  display:block; font-size:.72rem; font-weight:600; color:var(--brand); letter-spacing:.06em; margin-bottom:8px;
 }
 .motto-text{
-  font-family:"Noto Serif KR",serif; font-weight:700; font-size:1.05rem; line-height:1.75;
+  font-family:"Noto Serif KR",serif; font-weight:700; font-size:1.08rem; line-height:1.8;
   color:var(--ink-head); margin:0;
 }
-.motto-ref{ display:block; margin-top:8px; font-size:.78rem; color:var(--sage-deep); font-weight:600; }
-.quick-links{ display:grid; gap:10px; }
+.motto-ref{ display:block; margin-top:9px; font-size:.77rem; color:var(--sub-ink); font-weight:500; }
+.quick-links{ display:grid; gap:8px; }
 .quick-link{
   display:flex; align-items:center; justify-content:space-between; gap:10px;
-  padding:14px 16px; border-radius:14px; border:1.5px solid var(--border);
-  background:var(--card-bg); color:var(--ink-head); text-decoration:none;
-  font-weight:700; font-size:.95rem; line-height:1.4;
+  padding:15px 16px; border-radius:var(--radius-md); border:1px solid var(--line);
+  background:var(--card); color:var(--ink-head); text-decoration:none;
+  font-weight:600; font-size:.93rem; line-height:1.45; transition:.15s ease;
 }
-.quick-link::after{ content:"\203A"; color:var(--brand); font-size:1.4rem; line-height:1; flex:0 0 auto; }
-.quick-link small{ display:block; margin-top:2px; font-weight:500; font-size:.76rem; color:var(--sub-ink); }
-.quick-link.is-primary{ background:var(--brand); border-color:var(--brand); color:#fff; }
-.quick-link.is-primary small{ color:rgba(255,255,255,.88); }
-.quick-link.is-primary::after{ color:#fff; }
-.quick-link:active, .quick-btn:active{ transform:scale(.98); }
-.quick-pair{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; }
+.quick-link:hover{ border-color:var(--line-strong); }
+.quick-link::after{ content:"\203A"; color:var(--sub-ink); font-size:1.3rem; line-height:1; flex:0 0 auto; }
+.quick-link small{ display:block; margin-top:2px; font-weight:400; font-size:.75rem; color:var(--sub-ink); }
+.quick-link.is-primary{ background:var(--ink-head); border-color:var(--ink-head); color:var(--paper); }
+.quick-link.is-primary small{ color:rgba(255,255,255,.72); }
+.quick-link.is-primary::after{ color:rgba(255,255,255,.6); }
+.quick-link:active, .quick-btn:active{ opacity:.85; }
+.quick-pair{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px; }
 .quick-btn{
-  display:flex; align-items:center; justify-content:center; padding:13px 8px; border-radius:14px;
-  border:1.5px solid var(--border); background:var(--card-bg); color:var(--ink-head);
-  text-decoration:none; font-weight:700; font-size:.92rem;
+  display:flex; align-items:center; justify-content:center; padding:13px 8px; border-radius:var(--radius-md);
+  border:1px solid var(--line); background:var(--card); color:var(--ink-head);
+  text-decoration:none; font-weight:600; font-size:.9rem;
 }
-.quick-btn.is-primary{ background:var(--brand); border-color:var(--brand); color:#fff; }
-.quick-pair{ grid-template-columns:repeat(3,1fr); }   /* 홈페이지 - 전화 - 지도 한 줄 */
-.install-note{ margin:12px 0 0; font-size:.82rem; color:var(--sub-ink); }
+.quick-btn.is-primary{ background:var(--ink-head); border-color:var(--ink-head); color:var(--paper); }
+.install-note{ margin:12px 0 0; font-size:.8rem; color:var(--sub-ink); }
 
 /* ---------- Action bar ---------- */
 .action-bar{
-  display:flex; gap:10px; padding:22px 16px 8px; max-width:640px; margin:0 auto;
+  display:flex; gap:8px; padding:24px 16px 8px; max-width:620px; margin:0 auto; flex-wrap:wrap;
 }
-.action-bar button{
+.action-bar > *{ min-width:140px; }
+.action-bar button, .action-bar .action-link{
   flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
-  font-family:"Noto Sans KR",sans-serif; font-size:.88rem; font-weight:700;
-  padding:13px 8px; border-radius:14px; border:1.5px solid var(--border);
-  background:var(--card-bg); color:var(--ink-head); cursor:pointer; transition:.15s ease;
+  font-family:inherit; font-size:.86rem; font-weight:600;
+  padding:13px 8px; border-radius:var(--radius-md); border:1px solid var(--line);
+  background:var(--card); color:var(--ink-head); cursor:pointer; text-decoration:none; transition:.15s ease;
 }
-.action-bar button.primary{ background:var(--brand); border-color:var(--brand); color:#fff; }
-.action-bar button:active{ transform:scale(.97); }
-.action-bar{ flex-wrap:wrap; }
-.action-bar > *{ min-width:140px; }   /* 좁은 화면에서 3+1 이 아니라 2+2 로 접히게 */
-.action-bar .action-link{
-  flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
-  font-size:.88rem; font-weight:700; padding:13px 8px; border-radius:14px;
-  border:1.5px solid var(--border); background:var(--card-bg); color:var(--ink-head);
-  text-decoration:none; transition:.15s ease;
-}
-.action-bar .action-link:active{ transform:scale(.97); }
+.action-bar button:hover, .action-bar .action-link:hover{ border-color:var(--line-strong); }
+.action-bar button.primary{ background:var(--ink-head); border-color:var(--ink-head); color:var(--paper); }
+.action-bar button:active, .action-bar .action-link:active{ opacity:.85; }
 
 .foot-note{
-  text-align:center; color:var(--sub-ink); padding:18px 16px 88px;
-  max-width:640px; margin:0 auto;
-  white-space:nowrap; font-size:clamp(.56rem, calc((100vw - 32px) / 37), .78rem);
+  text-align:center; color:var(--sub-ink); padding:20px 16px 88px;
+  max-width:620px; margin:0 auto;
+  white-space:nowrap; font-size:clamp(.56rem, calc((100vw - 32px) / 37), .76rem);
 }
 @media (max-width:350px){ .foot-note{white-space:normal;} }
 .visit-line{display:inline;}
@@ -309,23 +318,22 @@ main{padding:22px 16px 6px;}
 .visit-line b{font-weight:700; color:var(--brand); font-variant-numeric:tabular-nums;}
 
 .to-top{
-  position:fixed; right:18px; bottom:24px; width:46px; height:46px; border-radius:50%;
-  background:var(--brand); color:#fff; border:none; box-shadow:var(--shadow); cursor:pointer;
-  font-size:1.1rem; display:flex; align-items:center; justify-content:center;
+  position:fixed; right:18px; bottom:24px; width:42px; height:42px; border-radius:50%;
+  background:var(--ink-head); color:var(--paper); border:none; cursor:pointer;
+  box-shadow:0 4px 14px -6px rgba(0,0,0,.4);
+  font-size:1rem; display:flex; align-items:center; justify-content:center;
   opacity:0; pointer-events:none; transform:translateY(8px); transition:.2s ease; z-index:30;
 }
 .to-top.show{opacity:1; pointer-events:auto; transform:translateY(0);}
 
 .toast{
   position:fixed; left:50%; bottom:86px; transform:translate(-50%,10px);
-  background:var(--brand); color:#fff; font-size:.85rem; padding:10px 18px; border-radius:999px;
+  background:var(--ink-head); color:var(--paper); font-size:.84rem; padding:10px 18px; border-radius:999px;
   opacity:0; pointer-events:none; transition:.22s ease; z-index:40; white-space:nowrap;
 }
 .toast.show{opacity:1; transform:translate(-50%,0);}
 
-@media (min-width:480px){
-  .hero h1{font-size:2.4rem;}
-}
+@media (min-width:480px){ .hero h1{font-size:2.2rem;} }
 
 /* ---------- Print ---------- */
 @media print{
@@ -333,10 +341,7 @@ main{padding:22px 16px 6px;}
   .verse-text[data-ver="sae"]{display:none !important;}
   .verse-text[data-ver="gae"]{display:block !important;}
   body{background:#fff;}
-  .hero{
-    background:var(--peach-2) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact;
-    border-radius:0;
-  }
+  .hero{ background:#f4efe6 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; border-radius:0; }
   body[data-current-week="w9"] .day-panel[data-week="w9"]{display:block !important; break-inside:avoid; page-break-after:always;}
   body[data-current-week="w10"] .day-panel[data-week="w10"]{display:block !important; break-inside:avoid; page-break-after:always;}
   body[data-current-week="w11"] .day-panel[data-week="w11"]{display:block !important; break-inside:avoid; page-break-after:always;}
@@ -348,6 +353,180 @@ main{padding:22px 16px 6px;}
   .day-card{box-shadow:none; border:1px solid #ddd;}
   .verse-block,.prayer-block{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 }
+
+/* ===== C: 음영으로 층을 나눈 모던 ===== */
+body{ background:var(--paper); line-height:1.8; }
+
+/* 히어로: 바닥보다 살짝 밝은 면 + 아래로 깔리는 그림자 */
+.hero{
+  background:linear-gradient(180deg, var(--card) 0%, var(--tint) 100%);
+  padding:48px 22px 34px; border-bottom:1px solid var(--line);
+  border-radius:0 0 24px 24px; box-shadow:var(--lift-1);
+}
+.hero-kicker{
+  background:var(--brand-soft); color:var(--brand); font-weight:700;
+  font-size:.73rem; letter-spacing:.02em; padding:5px 11px; border-radius:7px; margin-bottom:16px;
+}
+.hero h1{ font-size:2.05rem; font-weight:700; line-height:1.34; margin-bottom:18px; }
+.hero-intro{ font-size:.94rem; opacity:.75; }
+.hero-photo{ border-radius:16px; border:none; box-shadow:var(--lift-2); }
+.hero-tag{ border-radius:999px; border:1px solid var(--line); box-shadow:var(--lift-1); }
+.hero-tag:hover{ box-shadow:var(--lift-3); transform:translateY(-1px); }
+
+/* 주차 바 / 요일 */
+.week-arrow{ background:var(--card); border:1px solid var(--line); box-shadow:var(--lift-1); border-radius:50%; }
+.week-range{ font-size:1.02rem; }
+.day-selector{
+  background:color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line); gap:6px; padding:12px 16px;
+}
+.pill{
+  background:var(--card); border:1px solid var(--line); border-radius:12px;
+  box-shadow:var(--lift-1); color:var(--sub-ink);
+}
+.pill:hover{ box-shadow:var(--lift-2); }
+.pill.is-active{
+  background:var(--brand); border-color:var(--brand); color:var(--on-brand); box-shadow:var(--lift-3);
+}
+
+/* 본문 카드: 떠 있는 면 */
+main{ padding:24px 16px 6px; }
+.day-card{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius-lg);
+  box-shadow:var(--lift-2); padding:30px 22px 34px;
+}
+.day-badge{ color:var(--brand); letter-spacing:.04em; font-size:.73rem; }
+.day-title{ font-size:1.48rem; line-height:1.42; margin-bottom:28px; }
+.block-label{ color:var(--brand); letter-spacing:.07em; font-size:.71rem; }
+
+/* 말씀: 카드 안으로 들어간 면 */
+.verse-block{
+  background:var(--tint); border:1px solid var(--line);
+  border-left:3px solid var(--brand); border-radius:var(--radius-md);
+  padding:18px 18px 16px;
+}
+.verse-text{ font-size:1.08rem; line-height:1.98; }
+.vtab{ background:var(--card); border:1px solid var(--line); border-radius:8px; box-shadow:var(--lift-1); }
+.vtab.is-active{ background:var(--brand); border-color:var(--brand); color:var(--on-brand); box-shadow:var(--lift-1); }
+
+/* 삽화: 떠 있게 */
+.illus img{ border-radius:14px; border:none; box-shadow:var(--lift-2); }
+
+/* 기도: 색이 다른 들어간 면 */
+.prayer-block{
+  background:var(--brand-soft); border:1px solid transparent; border-radius:var(--radius-md);
+  padding:22px 20px 20px; box-shadow:inset 0 1px 0 rgba(255,255,255,.5);
+}
+.instruction{ color:var(--brand); border-left:2px solid var(--brand); padding-left:11px; font-size:.83rem; }
+.num-list li::before{ color:var(--brand); }
+.amen{ color:var(--brand); }
+
+/* 버튼류: 눌리는 느낌 */
+.sunday-link{ background:var(--brand); color:var(--on-brand); border-radius:var(--radius-md); box-shadow:var(--lift-2); }
+.sunday-link:active{ box-shadow:var(--lift-1); transform:translateY(1px); }
+.motto{ background:var(--tint); border:1px solid var(--line); border-radius:var(--radius-md); box-shadow:var(--lift-1); }
+.motto-year{ color:var(--brand); }
+.quick-link, .quick-btn, .action-bar button, .action-bar .action-link{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius-md); box-shadow:var(--lift-1);
+}
+.quick-link:hover, .quick-btn:hover, .action-bar button:hover, .action-bar .action-link:hover{ box-shadow:var(--lift-2); }
+.quick-link:active, .quick-btn:active, .action-bar button:active, .action-bar .action-link:active{
+  box-shadow:var(--lift-1); transform:translateY(1px);
+}
+.quick-link.is-primary, .quick-btn.is-primary, .action-bar button.primary{
+  background:var(--brand); border-color:var(--brand); color:var(--on-brand); box-shadow:var(--lift-2);
+}
+.quick-link.is-primary small{ color:rgba(255,255,255,.75); }
+.quick-link.is-primary::after{ color:rgba(255,255,255,.6); }
+.quick-link::after{ color:var(--brand); }
+
+.to-top{ background:var(--brand); color:var(--on-brand); box-shadow:var(--lift-3); }
+.toast{ background:var(--ink-head); border-radius:999px; box-shadow:var(--lift-3); }
+.closing-block{ border-top:1px solid var(--line); }
+
+@media print{
+  .hero{ background:#fff !important; box-shadow:none; border-radius:0; }
+  .day-card, .illus img, .verse-block, .prayer-block{ box-shadow:none !important; }
+}
+
+/* 초록 면 위 글자 대비 */
+.pill.is-active,.vtab.is-active,.sunday-link,.quick-link.is-primary,.quick-btn.is-primary,.action-bar button.primary,.to-top{ color:var(--on-brand); }
+.quick-link.is-primary small{ color:color-mix(in srgb, var(--on-brand) 72%, transparent); }
+.quick-link.is-primary::after{ color:color-mix(in srgb, var(--on-brand) 65%, transparent); }
+
+/* ===== D: 내용 덩어리마다 면을 따로 세운다 ===== */
+
+/* 큰 카드를 없앤다. 이제 각 블록이 카드다. */
+.day-card{
+  background:transparent; border:none; box-shadow:none; border-radius:0;
+  padding:0 0 18px;
+}
+.day-title{
+  font-size:1.5rem; line-height:1.4; margin:2px 4px 20px; letter-spacing:-.025em;
+}
+.day-badge{ margin-bottom:9px; }
+
+/* 기본 덩어리 — 해설 */
+.block{
+  background:var(--card); border:1px solid var(--line); border-radius:16px;
+  box-shadow:var(--lift-2); padding:22px 20px 24px; margin-bottom:14px;
+}
+.block-label{
+  display:flex; align-items:center; gap:7px;
+  color:var(--brand); letter-spacing:.05em; font-size:.72rem; margin-bottom:13px;
+}
+.block-label::before{
+  content:""; width:5px; height:5px; border-radius:50%;
+  background:currentColor; flex:0 0 auto; opacity:.85;
+}
+
+/* 말씀 — 조금 가라앉은 면에 초록 기둥 */
+.verse-block{
+  background:var(--tint); border:1px solid var(--line); border-left:4px solid var(--brand);
+  border-radius:16px; padding:20px 20px 18px; box-shadow:var(--lift-1);
+}
+.verse-head{ margin-bottom:14px; }
+.verse-head .block-label{ margin-bottom:0; }
+
+/* 기도 — 초록 면 */
+.prayer-block{
+  background:var(--brand-soft); border:1px solid transparent;
+  border-radius:16px; padding:22px 20px 22px; box-shadow:var(--lift-1);
+}
+
+/* 감사 고백 — 모래빛 면 */
+.closing-block{
+  background:var(--sand); border:1px solid var(--sand-line);
+  border-top:1px solid var(--sand-line); border-radius:16px;
+  padding:22px 20px 22px; box-shadow:var(--lift-1); margin-bottom:0;
+}
+.closing-block .block-label{ color:var(--accent); }
+.amen{ color:var(--accent); }
+
+/* 삽화 — 덩어리 사이에 떠 있게 */
+.illus{ margin:14px 0; }
+.illus img{ border-radius:16px; box-shadow:var(--lift-2); }
+
+.motto{ border-radius:16px; box-shadow:var(--lift-1); margin-bottom:14px; }
+
+@media print{
+  .block, .verse-block, .prayer-block, .closing-block{ box-shadow:none !important; }
+}
+
+/* ===== E: 색을 더 낮추고 흰 면 위주로 ===== */
+.verse-block{ background:var(--tint); border-left-width:3px; }
+.prayer-block{ border:1px solid var(--line); }
+.closing-block{ border:1px solid var(--sand-line); }
+.block-label{ color:var(--sub-ink); }
+.verse-block .block-label{ color:var(--brand); }
+.prayer-block .block-label{ color:var(--brand); }
+.closing-block .block-label{ color:var(--sub-ink); }
+.block-label::before{ opacity:.6; }
+.verse-block .block-label::before, .prayer-block .block-label::before{ opacity:.9; }
+.instruction{ color:var(--sub-ink); border-left-color:var(--line-strong); }
+.amen{ color:var(--sub-ink); }
+
 </style>
 </head>
 <body>
@@ -355,7 +534,7 @@ main{padding:22px 16px 6px;}
 
   <header class="hero">
     <div class="hero-inner">
-      <span class="hero-kicker">&lsquo;3분묵상&rsquo;으로 &lsquo;자녀&rsquo;와 함께 하는 축복기도문</span>
+      <span class="hero-kicker">&lsquo;아침묵상&rsquo;으로 &lsquo;자녀&rsquo;와 함께 하는 축복기도문</span>
       <h1>무릎으로 짓는<br>축복의 우리 가정</h1>
       <div class="hero-photo">
         <img src="img/common-1.jpg" alt="아빠, 엄마, 두 아이와 강아지가 함께 웃고 있는 가족 그림" loading="lazy">
@@ -365,7 +544,7 @@ main{padding:22px 16px 6px;}
         <span class="hero-church">대한예수교장로회 일원중앙교회</span>
         <a class="hero-tag" href="https://www.youtube.com/playlist?list=PLrSK6-9n7KdaSAMHQTev2VmildHhmw3R4" target="_blank" rel="noopener noreferrer">
           <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#e2402c"/><path d="M10 8.3v7.4l6.4-3.7z" fill="#fff"/></svg>
-          하루시작 3분묵상 유튜브<span class="go-arrow">›</span>
+          하루시작 아침묵상 유튜브<span class="go-arrow">›</span>
         </a>
       </div>
     </div>
@@ -3678,7 +3857,7 @@ main{padding:22px 16px 6px;}
             <div class="quick-links">
               <a class="quick-link" href="./archive.html"><span>지난 묵상 다시 보기<small>이전 주차 보관함</small></span></a>
               <a class="quick-link" href="https://iwcch-tv.github.io/Sunday-Message-Cell-Group-Sharing/#top" target="_blank" rel="noopener noreferrer"><span>주일말씀 다시보기<small>소그룹 나눔 페이지</small></span></a>
-              <a class="quick-link" href="https://www.youtube.com/playlist?list=PLrSK6-9n7KdaSAMHQTev2VmildHhmw3R4" target="_blank" rel="noopener noreferrer"><span>하루시작 3분묵상<small>유튜브 재생목록</small></span></a>
+              <a class="quick-link" href="https://www.youtube.com/playlist?list=PLrSK6-9n7KdaSAMHQTev2VmildHhmw3R4" target="_blank" rel="noopener noreferrer"><span>하루시작 아침묵상<small>유튜브 재생목록</small></span></a>
               <a class="quick-link" href="https://www.youtube.com/@iwcch-tv" target="_blank" rel="noopener noreferrer"><span><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#e2402c"/><path d="M10 8.3v7.4l6.4-3.7z" fill="#fff"/></svg> 일원중앙교회 유튜브<small>예배 영상과 말씀</small></span></a>
             </div>
           </div>
