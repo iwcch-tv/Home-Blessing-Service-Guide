@@ -1,4 +1,4 @@
-const CACHE_NAME = 'blessing-prayer-v2';
+const CACHE_NAME = 'blessing-prayer-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
